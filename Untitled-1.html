@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Bagus</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Swiper CSS for portfolio slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body class="simple-mode">
+  <!-- Main portfolio section -->
+  <section id="simple-mode" class="mode-section active">
+    <!-- Header navigation -->
+    <header class="header">
+      <div class="logo">BW</div>
+      <div class="header-center">
+        <span class="copyright-text">©2025 • Built by Bagus</span>
+      </div>
+      <nav class="nav simple-nav">
+        <!-- CV download button -->
+        <a class="mode-toggle-btn cv-btn" href="https://drive.google.com/file/d/1og04751bYLObugQsILr20dbFDDcdScSw/view?usp=drive_link" download>My CV</a>
+        <!-- Contact modal trigger -->
+        <button class="mode-toggle-btn menu-btn" data-target="contact" aria-label="Contact" aria-haspopup="dialog" aria-controls="modal-contact">Contact me</button>
+      </nav>
+    </header>
+
+    <!-- Main content area -->
+    <main class="main-content">
+      <div class="simple-hero">
+        <h1 class="hero-name">I PUTU BAGUS WISWANATHAN</h1>
+        <h5 class="hero-job">Information Systems Student</h5>
+        <div class="hero-stage">
+          <!-- Profile image -->
+          <img class="hero-image" src="images\Studio Session-023.JPG" alt="Foto" />
+          <!-- Interactive cards surrounding the profile image -->
+          <div class="cards-ring">
+            <!-- About section card -->
+            <button class="app-card" style="--x:-110%;--y:-0%;--w:270px;--h:250px;" data-target="about" aria-haspopup="dialog" aria-controls="modal-about">
+              <span class="card-title">About</span>
+              <span class="card-desc">More than just a student. Discover the passion and story behind my journey in the world of information systems</span>
+            </button>
+            <!-- Education section card -->
+            <button class="app-card" style="--x:-110%;--y:110%;--w:270px;--h:250px;" data-target="education" aria-haspopup="dialog" aria-controls="modal-education">
+              <span class="card-title">Education</span><span class="card-desc">Explore my knowledge base, from analytical thinking in high school to technological expertise in college</span>
+            </button>
+            <!-- Contact section card -->
+            <button class="app-card" style="--x:0;--y:150%;--w:270px;--h:200px;" data-target="contact" aria-haspopup="dialog" aria-controls="modal-contact">
+              <span class="card-title">Contact</span><span class="card-desc">Interested in discussing, collaborating, or simply sharing ideas? Let's connect through this platform</span>
+            </button>
+            <!-- Skills section card -->
+            <button class="app-card" style="--x:110%;--y:-0%;--w:270px;--h:250px;" data-target="skills" aria-haspopup="dialog" aria-controls="modal-skills">
+              <span class="card-title">Skills</span><span class="card-desc">From lines of code to team collaboration. See the tools and expertise I have at my disposal to create solutions</span>
+            </button>
+            <!-- Portfolio section card -->
+            <button class="app-card" style="--x:110%;--y:110%;--w:270px;--h:250px;" data-target="portfolio" aria-haspopup="dialog" aria-controls="modal-portfolio">
+              <span class="card-title">Portfolio</span><span class="card-desc">See how ideas are transformed into tangible works, including the 'INVESTOS' OS distro, which has been registered with the Indonesian Intellectual Property Rights Agency(HAKI)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <!-- Hidden content sections that get cloned into modals -->
+  <div id="content-sections" hidden>
+    <!-- About section content -->
+    <section id="about">
+      <h2>About</h2>
+      <p><b>Hello, I'm Bagus</b></p>
+      <p class="about-text">
+        I believe that every line of code can tell a story. My story is one of curiosity and a drive to solve problems, beginning with a science background and now centered on the dynamic world of Information Systems. This belief was truly tested during the development of INVESTOS, a custom Ubuntu-based OS for investors. Transforming a complex idea into a HAKI-registered product with a team was a formidable challenge, filled with technical hurdles and collaborative complexities. However, it was by navigating these very obstacles that I grew the most, solidifying not only my technical skills but also my passion for building technology that truly empowers users.
+      </p>
+      <p class="tagline">"Challenges are partners in growth"</p>
+    </section>
+    <!-- Education timeline section -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="timeline-wrapper">
+        <!-- Timeline line -->
+        <div class="middle-line"></div>
+        <!-- Educational milestones -->
+        <div class="box box-top">
+          <div class="date"><p>2012</p></div>
+          <div class="box-content"><p>SD Negeri 1 Sukadana</p></div>
+        </div>
+        <div class="box box-bottom">
+          <div class="date"><p>2018</p></div>
+          <div class="box-content"><p>SMP Negeri 1 Kubu</p></div>
+        </div>
+        <div class="box box-top">
+          <div class="date"><p>2021</p></div>
+          <div class="box-content"><p>SMA Negeri 1 Singaraja</p></div>
+        </div>
+        <div class="box box-bottom">
+          <div class="date"><p>2024</p></div>
+          <div class="box-content"><p>Universitas Pendidikan Ganesha</p></div>
+        </div>
+      </div>
+    </section>
+    <!-- Portfolio showcase section -->
+    <section id="portfolio">
+      <h2>Portfolio</h2>
+      <!-- Swiper carousel for portfolio projects -->
+      <div class="swiper portfolio-swiper">
+        <div class="swiper-wrapper">
+          <!-- INVESTOS Project Slide -->
+          <div class="swiper-slide">
+            <!-- Clickable image area for gallery -->
+            <div class="portfolio-image-area">
+              <img src="images\Screenshot 2025-10-01 071324.png" alt="INVESTOS Project">
+            </div>
+            <!-- Project information overlay -->
+            <div class="portfolio-content">
+              <h3>INVESTOS</h3>
+              <p>INVESTOS is a custom operating system built upon the robust and secure Ubuntu framework. It is specifically designed to provide an optimized and tailored environment for financial enthusiasts, traders, and investors. The system integrates a curated suite of tools and a unique interface focused on streamlining investment analysis and portfolio management. This project was brought to life through the collaborative effort of a dedicated five-member student team, combining our diverse skills into a single, functional product. As a testament to its originality and successful development, INVESTOS has been officially registered and recognized with Intellectual Property Rights (HAKI).</p>
+            </div>
+          </div>
+          <!-- Duplicate slide for demonstration -->
+          <div class="swiper-slide">
+            <div class="portfolio-image-area">
+              <img src="images\Screenshot 2025-10-01 071324.png" alt="INVESTOS Project">
+            </div>
+            <div class="portfolio-content">
+              <h3>INVESTOS</h3>
+              <p>INVESTOS is a custom operating system built upon the robust and secure Ubuntu framework. It is specifically designed to provide an optimized and tailored environment for financial enthusiasts, traders, and investors. The system integrates a curated suite of tools and a unique interface focused on streamlining investment analysis and portfolio management. This project was brought to life through the collaborative effort of a dedicated five-member student team, combining our diverse skills into a single, functional product. As a testament to its originality and successful development, INVESTOS has been officially registered and recognized with Intellectual Property Rights (HAKI).</p>
+            </div>
+          </div>
+        </div>
+        <!-- Swiper navigation buttons -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+    <!-- Interactive skills showcase section -->
+    <section id="skills">
+      <h2>Skills & Expertise</h2>
+      <p style="text-align: center; margin-bottom: 2rem;">Click and explore my technical abilities</p>
+      
+      <div class="skills-showcase">
+        <!-- Scrolling logos container -->
+        <div class="logos-container" id="logosContainer">
+          <div class="logos-track" id="logosTrack">
+            <!-- Primary skill logos -->
+            <div class="logo-item" data-skill="ProjectManagement">
+              <img src="images\gantt-chart.png" alt="Project Management">
+            </div>
+            <div class="logo-item" data-skill="Web">
+              <img src="images\craiyon_065526_simple__minimalist__3_color__elegant__represent_i18n_product_design__I_want_to_put_it_under_my_skill.png" alt="Web Development">
+            </div>
+            <div class="logo-item" data-skill="Software">
+              <img src="images\flow-chart.png" alt="Software Engineering">
+            </div>
+            <div class="logo-item" data-skill="os">
+              <img src="images\linux_os_logo_icon_134670.png" alt="Operating Systems">
+            </div>
+            <div class="logo-item" data-skill="data">
+              <img src="images\database-icon-database-free-download-png-79d4fd68ccb469d80526b17e912e8005.png" alt="Database Management">
+            </div>
+            <div class="logo-item" data-skill="req">
+              <img src="images\magnifying-glass.png" alt="Requirements Analysis">
+            </div>
+            <div class="logo-item" data-skill="team">
+              <img src="images\talking.png" alt="Teamwork">
+            </div>
+            <div class="logo-item" data-skill="Document">
+              <img src="images\folder.png" alt="Documentation">
+            </div>
+            <!-- Duplicate set for seamless infinite scrolling -->
+            <div class="logo-item" data-skill="ProjectManagement">
+              <img src="images\gantt-chart.png" alt="Project Management">
+            </div>
+            <div class="logo-item" data-skill="Web">
+              <img src="images\craiyon_065526_simple__minimalist__3_color__elegant__represent_i18n_product_design__I_want_to_put_it_under_my_skill.png" alt="Web Development">
+            </div>
+            <div class="logo-item" data-skill="Software">
+              <img src="images\flow-chart.png" alt="Software Engineering">
+            </div>
+            <div class="logo-item" data-skill="os">
+              <img src="images\linux_os_logo_icon_134670.png" alt="Operating Systems">
+            </div>
+            <div class="logo-item" data-skill="data">
+              <img src="images\database-icon-database-free-download-png-79d4fd68ccb469d80526b17e912e8005.png" alt="Database Management">
+            </div>
+            <div class="logo-item" data-skill="req">
+              <img src="images\magnifying-glass.png" alt="Requirements Analysis">
+            </div>
+            <div class="logo-item" data-skill="team">
+              <img src="images\talking.png" alt="Teamwork">
+            </div>
+            <div class="logo-item" data-skill="Document">
+              <img src="images\folder.png" alt="Documentation">
+            </div>
+          </div>
+        </div>
+        <!-- Skill details display area -->
+        <div class="detail-area" id="detailArea">
+          <div class="detail-content" id="detailContent">
+            <p class="default-message" id="defaultMessage">Click a logo to learn more about my skills.</p>
+            
+            <div class="skill-detail" id="skillDetailProjectManagement">
+              <h3 class="skill-name">Project Management Fundamentals</h3>
+              <p class="skill-level">Dicoding Certifiedz</p>
+              <p class="skill-description">Understanding the basics of project management, from initiation and planning to execution, in order to complete projects on target and on time.</p>
+            </div>
+            
+            <div class="skill-detail" id="skillDetailWeb">
+              <h3 class="skill-name">Web Development</h3>
+              <p class="skill-level">Foundational Skill</p>
+              <p class="skill-description">Developing responsive and interactive user interfaces using modern web technologies to create an efficient digital experience.</p>
+            </div>
+            
+            <div class="skill-detail" id="skillDetailSoftware">
+              <h3 class="skill-name">Software Engineering Principles</h3>
+              <p class="skill-level">Core Academic Principle</p>
+              <p class="skill-description">Applying a systematic and disciplined approach to the software development life cycle, from requirements analysis to maintenance.</p>
+            </div>
+            
+            <div class="skill-detail" id="skillDetailOs">
+              <h3 class="skill-name">Operating Systems</h3>
+              <p class="skill-level">Applied in Projects</p>
+              <p class="skill-description">Possesses hands-on experience in customizing Linux distributions (INVESTOS), demonstrating a practical understanding of core operating system concepts.</p>
+            </div>
+            
+            <div class="skill-detail" id="skillDetailData">
+              <h3 class="skill-name">Database Management</h3>
+              <p class="skill-level">Core Competency</p>
+              <p class="skill-description">Understanding database design, modeling, and querying to effectively manage and retrieve data using relational database concepts.</p>
+            </div>
+            
+            <div class="skill-detail" id="skillDetailReq">
+              <h3 class="skill-name">Software Requirements Analysis</h3>
+              <p class="skill-level">Analytical Skill</p>
+              <p class="skill-description">Able to identify, analyze, and document user and system requirements to ensure the final product meets its objectives.</p>
+            </div>
+            
+            <div class="skill-detail" id="skillDetailTeam">
+              <h3 class="skill-name">Teamwork & Communication</h3>
+              <p class="skill-level">Proven in Practice</p>
+              <p class="skill-description">Collaborate effectively within a team to achieve common goals and communicate complex technical ideas clearly.</p>
+            </div>
+            
+            <div class="skill-detail" id="skillDetailDocument">
+              <h3 class="skill-name">Document Management</h3>
+              <p class="skill-level">Organizational Skill</p>
+              <p class="skill-description">Proficient in creating, managing, and maintaining clear and structured documentation for academic and technical project needs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact form and social links section -->
+    <section id="contact">
+      <h2>Let's Get in Touch</h2>
+      <p style="text-align: center; margin-bottom: 2rem;">Feel free to reach out via the form or connect with me on social media.</p>
+      
+      <div class="contact-grid">
+        <!-- Contact form -->
+        <div class="form-card">
+          <h3>Send me a Message</h3>
+          <form id="contact-form" action="https://formspree.io/f/mqayqoby" method="POST">
+            <div class="name-fields">
+              <input type="text" id="firstname" name="firstname" placeholder="Your firstname" required>
+              <input type="text" id="lastname" name="lastname" placeholder="Your lastname" required>
+            </div>
+            <input type="email" id="contact-email" name="email" placeholder="Your email address" required>
+            <input type="text" id="contact-subject" name="subject" placeholder="Your subject of this message" required>
+            <textarea id="contact-message" name="message" placeholder="Say something about us" required></textarea>
+            <button type="submit" class="submit-btn">Send Message</button>
+            <p class="microcopy">
+              I'll get back to you within 24 hours. 
+              <a href="mailto:wiswanathanbagus45@gmail.com">Or email me directly</a>.
+            </p>
+          </form>
+        </div>
+        <!-- Social media links -->
+        <div class="social-section">
+          <h3>Or connect with me on social media</h3>
+          <div class="social-links">
+            <a href="https://github.com/awsiw" target="_blank" title="GitHub" class="social-link">
+              <span class="icon"><img src="images\github-icon-2.svg" alt="github" style="width: 25px; height: 25px;"></span>
+              <span class="label">@awsiw</span>
+            </a>
+            <a href="https://www.instagram.com/bgus_nathan?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" title="instagram" class="social-link">
+              <span class="icon"><img src="images\5ecec6ef73e4440004f09e75.png" alt="instagram" style="width: 35px; height: 35px;"></span>
+              <span class="label">@bgus_nathan</span>
+            </a>
+            <a href="https://id.linkedin.com/in/i-putu-bagus-wiswanathan-b55a86381" target="_blank" title="LinkedIn" class="social-link">
+              <span class="icon">💼</span>
+              <span class="label">Profile</span>
+            </a>
+            <a href="mailto:wiswanathanbagus45@gmail.com" target="_blank" title="Email" class="social-link">
+              <span class="icon">📧</span>
+              <span class="label">Email Me</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <!-- Modal overlay for displaying content sections -->
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" id="modal">
+      <button class="modal-close" aria-label="Close modal" id="modal-close">✕</button>
+      <div class="modal-content" id="modal-content">
+      </div>
+    </div>
+  </div>
+  <!-- Swiper JS library for portfolio carousel -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Main application script -->
+  <script src="script.js"></script>
+</body>
+</html>
